@@ -31,13 +31,13 @@ class EnglishPage(HTMLParser):
         if tag == "html":
             attrs["lang"] = "en"
         if tag == "meta" and attrs.get("name") == "description":
-            attrs["content"] = "Graph Styler 0.4.2 guide: themes, color group preservation, experimental 3D, sharing and PNG export."
+            attrs["content"] = "Graph Styler 0.6.0 guide: themes, color group preservation, the 3D graph, sharing and image export."
         if tag == "link" and attrs.get("rel") == "canonical":
             attrs["href"] = "https://graph-styler.pages.dev/en/"
         if tag == "meta" and attrs.get("property") == "og:url":
             attrs["content"] = "https://graph-styler.pages.dev/en/"
         if tag == "meta" and attrs.get("property") == "og:description":
-            attrs["content"] = "Themes, your own color groups, experimental 3D and PNG export."
+            attrs["content"] = "Themes, your own color groups, an interactive 3D graph and image export."
         for key in ("src", "href"):
             value = attrs.get(key, "")
             if value.startswith("assets/") or value in ("style.css", "script.js"):

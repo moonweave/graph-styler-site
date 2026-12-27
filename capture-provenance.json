@@ -15,9 +15,51 @@
     "directory": "assets/research-041",
     "vault": "research-wiki",
     "privacy": "Search/file sidebar closed; note titles not visible; no note contents captured",
-    "captures": ["overview.jpg", "vaporwave.jpg", "sunset.jpg", "groups.jpg", "customize.jpg", "export-options.jpg", "share.jpg", "3d-panel.jpg", "3d-layouts.jpg"],
-    "size": [3024, 1898]
+    "captures": [
+      "overview.jpg",
+      "vaporwave.jpg",
+      "sunset.jpg",
+      "groups.jpg",
+      "customize.jpg",
+      "export-options.jpg",
+      "share.jpg",
+      "3d-panel.jpg",
+      "3d-layouts.jpg"
+    ],
+    "size": [
+      3024,
+      1898
+    ]
   },
   "generatedResult": "export-result.png",
-  "export": { "preset": "Vaporwave", "aspect": "4:5", "scale": 2, "fit": true, "caption": ["date", "notes", "preset"], "size": [4672, 5840], "trigger": "Actual Export graph as PNG UI button" }
+  "export": {
+    "preset": "Vaporwave",
+    "aspect": "4:5",
+    "scale": 2,
+    "fit": true,
+    "caption": [
+      "date",
+      "notes",
+      "preset"
+    ],
+    "size": [
+      4672,
+      5840
+    ],
+    "trigger": "Actual Export graph as PNG UI button"
+  },
+  "graph3dCaptures": {
+    "directory": "assets/3d-060",
+    "capturedAt": "2026-12-27",
+    "pluginVersion": "0.6.0",
+    "obsidianVersion": "1.15.1",
+    "vault": "synthetic 800-note sample vault",
+    "captures": [
+      "3d-graph.jpg",
+      "3d-around.jpg",
+      "3d-panel.png",
+      "3d-export.jpg"
+    ],
+    "source": "https://github.com/moonweave/obsidian-graph-styler/tree/0.6.0/docs"
+  }
 }

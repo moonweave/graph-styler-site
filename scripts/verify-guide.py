@@ -67,7 +67,7 @@ for filename in ("index.html", "en/index.html"):
     page.feed(html)
     assert not page.stack, "unclosed elements"
     assert page.h1 == 1, "one H1 required"
-    assert "0.4.2" in html and "2026-10-26" in html and "0.4.1" in html
+    assert "0.6.0" in html and "2026-12-27" in html and "0.4.1" in html
     assert "graph-view-content" not in html, "obsolete CSS selector"
     for link in page.links:
         if link.startswith("#"):
@@ -79,7 +79,7 @@ for filename in ("index.html", "en/index.html"):
     assert "assets/ui/" not in html, "historical UI capture still referenced"
     assert "assets/ui-041/" not in html, "demo capture still referenced instead of research-wiki"
     ui_images = page.images
-    expected = {"overview.jpg", "vaporwave.jpg", "sunset.jpg", "groups.jpg", "customize.jpg", "share.jpg", "3d-panel.jpg", "3d-layouts.jpg", "export-options.jpg", "export-result.png"}
+    expected = {"overview.jpg", "vaporwave.jpg", "sunset.jpg", "groups.jpg", "customize.jpg", "share.jpg", "export-options.jpg", "export-result.png", "3d-panel.png", "3d-graph.jpg", "3d-around.jpg", "3d-export.jpg"}
     assert {Path(image["src"]).name for image in ui_images} == expected, "current capture coverage incomplete"
     for image in ui_images:
         data = (file.parent / image["src"]).read_bytes()

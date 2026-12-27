@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-10-26",
+  "checkedAt": "2026-12-27",
   "claims": [
     {
       "id": "release",
@@ -16,13 +16,6 @@
       "volatility": "high"
     },
     {
-      "id": "3d",
-      "claim": "Experimental 3D has Force, Orbital and Globe layouts, Original and Deep Space looks, and snapshot-based global filters with limited group-query support.",
-      "sourceUrl": "https://github.com/moonweave/obsidian-graph-styler/blob/0.4.1/README.ko.md",
-      "verifiedAt": "2026-10-14",
-      "volatility": "high"
-    },
-    {
       "id": "css",
       "claim": "Graph color probes, view-content iframe filters and input pass-through selectors match the released CSS generator; manual snippets depend on private app internals.",
       "sourceUrl": "https://github.com/moonweave/obsidian-graph-styler/blob/0.4.1/main.js",
@@ -31,9 +24,16 @@
     },
     {
       "id": "release-042-controls",
-      "claim": "0.4.2 adds Start/Pause rotation and Refresh from 2D graph; refresh resets the camera and graph filters do not synchronize live. Existing guide captures remain 0.4.1.",
+      "claim": "Refresh from 2D graph reloads the visible nodes and resets the camera; graph filters do not synchronize live.",
       "sourceUrl": "https://github.com/moonweave/obsidian-graph-styler/releases/tag/0.4.2",
       "verifiedAt": "2026-10-26",
+      "volatility": "high"
+    },
+    {
+      "id": "3d-060",
+      "claim": "The 3D graph is a standard feature with Force, Orbital and Globe layouts and two looks. 0.6.0 adds note names, Find note, the surroundings of one note (1 to 3 links) and image export of the 3D view.",
+      "sourceUrl": "https://github.com/moonweave/obsidian-graph-styler/releases/tag/0.6.0",
+      "verifiedAt": "2026-12-27",
       "volatility": "high"
     }
   ]
