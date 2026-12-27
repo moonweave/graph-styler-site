@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Graph Styler — Your Obsidian graph, one click away</title>
-  <meta name="description" content="Graph Styler 0.4.2 guide: themes, color group preservation, experimental 3D, sharing and PNG export.">
+  <meta name="description" content="Graph Styler 0.6.0 guide: themes, color group preservation, the 3D graph, sharing and image export.">
   <meta property="og:title" content="Graph Styler">
-  <meta property="og:description" content="Themes, your own color groups, experimental 3D and PNG export.">
+  <meta property="og:description" content="Themes, your own color groups, an interactive 3D graph and image export.">
   <meta property="og:image" content="https://graph-styler.pages.dev/assets/research-041/overview.jpg">
   <meta property="og:url" content="https://graph-styler.pages.dev/en/">
   <link rel="canonical" href="https://graph-styler.pages.dev/en/">
@@ -39,7 +39,7 @@
       <div class="hero-text">
         <h1>Your Obsidian graph,<br>one click away.</h1>
         <p class="lead">Change colors and glow, keep your current physics. No hand-written CSS needed.</p>
-        <p class="muted small">Updated for 0.4.2 · October 26, 2026 · @phd.ai.log</p>
+        <p class="muted small">Updated for 0.6.0 · December 27, 2026 · @phd.ai.log</p>
         <div class="cta">
           <a class="btn primary" href="https://obsidian.md/plugins?id=graph-styler" target="_blank" rel="noopener">Install from Obsidian →</a>
           <a class="btn ghost" href="#usage">See how</a>
@@ -53,7 +53,7 @@
     <!-- ABOUT -->
     <section id="about" class="section">
       <h2>What it is</h2>
-      <p class="big">Obsidian's graph shows notes and their links as dots and lines. Graph Styler changes its <b>colors, background and glow with one preset</b>. Built-in presets leave your physics and sizes alone. It does not analyze your notes or create new links.</p>
+      <p class="big">Obsidian's graph shows notes and their links as dots and lines. Graph Styler changes its <b>colors, background and glow with one preset</b>. You can also explore the same graph in 3D and save it as an image. Built-in presets leave your physics and sizes alone. It does not analyze your notes or create new links.</p>
       <ul class="feature-grid">
         <li><span class="fi">🎨</span><b>14 presets</b><em>From Neon to Nord & Dracula</em></li>
         <li><span class="fi">🎛️</span><b>Make your own</b><em>Tune with sliders, then save</em></li>
@@ -177,7 +177,7 @@
     <!-- USAGE -->
     <section id="usage" class="section">
       <h2>How to use</h2>
-      <p class="muted small">All captures come from research-wiki in Graph Styler 0.4.1 and Obsidian 1.14.4, using the same dark app theme and English UI. Open an image for its original.</p>
+      <p class="muted small">Except for the 3D section, captures come from research-wiki in Graph Styler 0.4.1 and Obsidian 1.14.4, using the same dark app theme and English UI. Open an image for its original.</p>
       <ol class="steps big-steps">
         <li><span class="n">1</span><span>Open the graph view and click the <b>🎨 palette icon</b> in the left ribbon — a panel opens on the right.</span></li>
         <li><span class="n">2</span><span><b>Tap a preset</b> — the graph restyles instantly. Keep the panel open while you move the graph.</span></li>
@@ -224,16 +224,27 @@
     </section>
 
     <section id="graph3d" class="section">
-      <h2>Open the 3D graph</h2>
+      <h2>Explore the graph in 3D</h2>
       <div class="visual-step">
-        <figure class="ui-shot">
-          <a class="ui-panel ui-panel--research-3d" href="../assets/research-041/3d-panel.jpg"><img src="../assets/research-041/3d-panel.jpg" width="3024" height="1898" loading="lazy" alt="Research wiki dark-theme 3D panel with Look, Orbital layout, center and auto-rotate"></a>
-          <figcaption>3D panel captured in 0.4.1 · Look controls appearance, Layout controls arrangement. Orbital enables the center input.</figcaption>
-        </figure>
+      <figure class="ui-shot">
+        <a href="../assets/3d-060/3d-panel.png"><img src="../assets/3d-060/3d-panel.png" width="522" height="594" loading="lazy" alt="3D graph group in the Graph Styler panel: Open 3D graph, Look, Layout, Show note names, Auto-rotate and Rotation speed"></a>
+        <figcaption>The 3D group in 0.6.0 · Look sets the mood, Layout the arrangement.</figcaption>
+      </figure>
         <div class="visual-copy">
-      <p class="big">Expand <b>🧊 3D (experimental)</b>, enable the view and select <b>Open 3D graph</b>. Off by default; experimental behavior may change.</p>
+      <p class="big">Expand <b>🧊 3D graph</b> in the panel and select <b>Open 3D graph</b>. There is no switch to turn on first.</p>
+      <p class="muted">The most-linked notes are named from the start, and more names appear as you zoom in. Turn off <b>Show note names</b> if you prefer dots only.</p>
         </div>
       </div>
+      <figure class="ui-result">
+        <a href="../assets/3d-060/3d-graph.jpg"><img src="../assets/3d-060/3d-graph.jpg" width="1600" height="1000" loading="lazy" alt="3D graph of an 800-note sample vault in the Neon preset with names on the most-linked notes"></a>
+        <figcaption>An 800-note sample vault · Neon · 0.6.0</figcaption>
+      </figure>
+      <h3>Find a note, or show only what is around it</h3>
+      <p class="muted">Select <b>Find note</b> in the 3D view and search by name; the camera brings the note to the middle. Then show only its surroundings, 1 to 3 links away. From an open note, use the command <b>Open 3D graph around the current note</b>.</p>
+      <figure class="ui-result">
+        <a href="../assets/3d-060/3d-around.jpg"><img src="../assets/3d-060/3d-around.jpg" width="1600" height="1000" loading="lazy" alt="3D graph showing only the notes within two links of the note Second brain"></a>
+        <figcaption>Only the notes within two links of “Second brain”</figcaption>
+      </figure>
       <p class="muted"><b>Layout</b> and <b>Look</b> are separate: three layouts (Force, Orbital, Globe) and two looks (Original, Deep Space).</p>
       <div class="table-scroll" role="region" tabindex="0" aria-label="3D layouts">
         <table>
@@ -246,12 +257,8 @@
           </tbody>
         </table>
       </div>
-      <figure class="ui-shot ui-menu-shot">
-        <a class="ui-panel ui-panel--research-layout" href="../assets/research-041/3d-layouts.jpg"><img src="../assets/research-041/3d-layouts.jpg" width="3024" height="1898" loading="lazy" alt="Actual Layout dropdown showing Force graph, Orbital and Globe in 0.4.1"></a>
-        <figcaption>The actual Layout dropdown: Force graph, Orbital and Globe.</figcaption>
-      </figure>
       <p class="muted">Drag to rotate, scroll or pinch to zoom, Shift-drag or right-drag to pan. Hover for a name and highlighted links; click to open the note. Start or pause rotation at the top right of the 3D view.</p>
-      <p class="tip"><b>After changing filters, select “Refresh from 2D graph” in the 3D view.</b> This reloads visible nodes and links from the open global graph and resets the camera. Filters do not update live. Without a global graph it uses all Markdown notes, not the local graph. Color groups support <code>path:</code> and <code>tag:</code>; arbitrary queries, arrows and text-fade settings do not all carry over.</p>
+      <p class="tip"><b>After changing filters, select “Refresh from 2D graph” in the 3D view.</b> This reloads visible nodes and links from the open global graph and resets the camera. Filters do not update live. Without a global graph it uses all Markdown notes. Color groups support <code>path:</code> and <code>tag:</code>; arbitrary queries and arrows do not all carry over.</p>
     </section>
 
     <section id="share-export" class="section">
@@ -272,21 +279,25 @@
           <figcaption>4:5 → More options → 2x and Fit whole graph. Save with Export graph as PNG above.</figcaption>
         </figure>
         <div class="visual-copy">
-      <h3>Export a 2D graph as PNG</h3>
+      <h3>Export a graph as an image</h3>
       <p class="muted">Select a global or local graph, then use <b>Export image</b> to save a PNG or copy an image. The panel uses the graph selected most recently. The default folder is <code>Graph Styler exports</code>; the result shows its path and an Open button.</p>
-      <p class="muted">For a post, try <b>4:5</b>, then <b>Fit whole graph</b> and <b>2x</b> under More options. Padding avoids cropping notes. Add a date, note count or preset name if useful. Export options do not change graph settings. This export is for 2D global and local graphs.</p>
+      <p class="muted">For a post, try <b>4:5</b>, then <b>Fit whole graph</b> and <b>2x</b> under More options. Padding avoids cropping notes. Add a date, note count or preset name if useful. Export options do not change graph settings. For a 3D graph, select <b>Save image</b> in the 3D view; it uses the same options.</p>
         </div>
       </div>
       <figure class="ui-result">
         <a href="../assets/research-041/export-result.png"><img src="../assets/research-041/export-result.png" width="4672" height="5840" loading="lazy" alt="Actual research-wiki Vaporwave PNG export, 2054 visible notes, 4:5, 2x and footer caption"></a>
         <figcaption>Actual PNG from the same research-wiki: Vaporwave, 2,054 notes, 4:5, 2x. One internal administrative note was filtered out for this public capture.</figcaption>
       </figure>
+      <figure class="ui-result">
+        <a href="../assets/3d-060/3d-export.jpg"><img src="../assets/3d-060/3d-export.jpg" width="800" height="1000" loading="lazy" alt="3D graph saved as a 4:5 image with Fit whole graph and a caption with preset, note count and date"></a>
+        <figcaption>A saved 3D graph · 4:5, Fit whole graph, caption · 0.6.0</figcaption>
+      </figure>
     </section>
     <section id="updates" class="section">
       <h2>Already installed?</h2>
-      <p class="muted">Use <b>Settings → Community plugins → Check for updates</b> and update Graph Styler. Check that its version is <b>0.4.2</b> or later. For manual installation, put the release's <code>main.js</code>, <code>manifest.json</code> and <code>styles.css</code> in the plugin folder.</p>
-      <p class="muted small">Release and 3D guidance checked: 2026-10-26 · Desktop only · Guide: @phd.ai.log · Plugin: Moonweave</p>
-      <p class="source-links"><a href="https://github.com/moonweave/obsidian-graph-styler/releases/tag/0.4.2">0.4.2 release ↗</a> · <a href="https://github.com/moonweave/obsidian-graph-styler/blob/0.4.2/README.md">Full documentation ↗</a> · <a href="https://obsidian.md/help/plugins/graph">Obsidian graph help ↗</a></p>
+      <p class="muted">Use <b>Settings → Community plugins → Check for updates</b> and update Graph Styler. Check that its version is <b>0.6.0</b> or later. For manual installation, put the release's <code>main.js</code>, <code>manifest.json</code> and <code>styles.css</code> in the plugin folder.</p>
+      <p class="muted small">Release and 3D guidance checked: 2026-12-27 · Desktop only · Guide: @phd.ai.log · Plugin: Moonweave</p>
+      <p class="source-links"><a href="https://github.com/moonweave/obsidian-graph-styler/releases/tag/0.6.0">0.6.0 release ↗</a> · <a href="https://github.com/moonweave/obsidian-graph-styler/blob/0.6.0/README.md">Full documentation ↗</a> · <a href="https://obsidian.md/help/plugins/graph">Obsidian graph help ↗</a></p>
     </section>
     </article>
 

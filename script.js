@@ -5,8 +5,8 @@
     en: "Graph Styler — Your Obsidian graph, one click away"
   };
   var DESCRIPTIONS = {
-    ko: "Graph Styler 0.4.1 사용 가이드. 테마 적용, 내 색상 그룹 유지, 실험적 3D, 프리셋 공유와 PNG 저장까지.",
-    en: "Graph Styler 0.4.1 guide: themes, color group preservation, experimental 3D, sharing and PNG export."
+    ko: "Graph Styler 0.6.0 사용 가이드. 테마 적용, 내 색상 그룹 유지, 3D 그래프, 프리셋 공유와 이미지 저장까지.",
+    en: "Graph Styler 0.6.0 guide: themes, color group preservation, the 3D graph, sharing and image export."
   };
 
   function setLang(lang) {
