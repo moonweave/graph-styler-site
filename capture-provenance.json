@@ -61,5 +61,20 @@
       "3d-export.jpg"
     ],
     "source": "https://github.com/moonweave/obsidian-graph-styler/tree/0.6.0/docs"
+  },
+  "demoVideos": {
+    "directory": "assets/demo-060",
+    "capturedAt": "2026-12-28",
+    "pluginVersion": "0.6.0",
+    "obsidianVersion": "1.15.1",
+    "vault": "synthetic 800-note sample vault",
+    "files": [
+      "2d.mp4",
+      "3d.mp4",
+      "2d.jpg",
+      "3d.jpg",
+      "cover.jpg"
+    ],
+    "staging": "Cursor drawn in, waits shortened, layout menu changed without its open list, camera moves smoothed"
   }
 }
