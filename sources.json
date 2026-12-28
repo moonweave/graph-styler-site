@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "claims": [
     {
       "id": "release",
@@ -34,6 +34,13 @@
       "claim": "The 3D graph is a standard feature with Force, Orbital and Globe layouts and two looks. 0.6.0 adds note names, Find note, the surroundings of one note (1 to 3 links) and image export of the 3D view.",
       "sourceUrl": "https://github.com/moonweave/obsidian-graph-styler/releases/tag/0.6.0",
       "verifiedAt": "2026-12-27",
+      "volatility": "high"
+    },
+    {
+      "id": "release-061",
+      "claim": "0.6.1 fixes bugs in the 3D graph, local graph colours and export folder names. No usage step in the guide changes.",
+      "sourceUrl": "https://github.com/moonweave/obsidian-graph-styler/releases/tag/0.6.1",
+      "verifiedAt": "2026-12-28",
       "volatility": "high"
     }
   ]
