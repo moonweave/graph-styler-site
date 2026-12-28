@@ -54,6 +54,13 @@
     });
   });
 
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.querySelectorAll("video[autoplay]").forEach(function (video) {
+      video.removeAttribute("autoplay");
+      video.pause();
+    });
+  }
+
   var urlLang = "";
   try {
     var params = new URLSearchParams(window.location.search);

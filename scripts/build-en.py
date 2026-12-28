@@ -38,7 +38,7 @@ class EnglishPage(HTMLParser):
             attrs["content"] = "https://graph-styler.pages.dev/en/"
         if tag == "meta" and attrs.get("property") == "og:description":
             attrs["content"] = "Themes, your own color groups, an interactive 3D graph and image export."
-        for key in ("src", "href"):
+        for key in ("src", "href", "poster"):
             value = attrs.get(key, "")
             if value.startswith("assets/") or value in ("style.css", "script.js"):
                 attrs[key] = "../" + value

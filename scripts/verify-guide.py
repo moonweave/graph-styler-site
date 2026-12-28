@@ -49,7 +49,7 @@ class Page(HTMLParser):
             self.sections.add(attrs.get("id"))
         if tag == "h1":
             self.h1 += 1
-        for key in ("href", "src"):
+        for key in ("href", "src", "poster"):
             if key in attrs:
                 self.links.append(attrs[key])
 
@@ -76,10 +76,11 @@ for filename in ("index.html", "en/index.html"):
             local = file.parent / link.split("?")[0].split("#")[0]
             assert local.exists(), f"missing local file: {local}"
     pages.append(page)
+    assert all(f"assets/demo-060/{clip}.mp4" in html for clip in ("2d", "3d")), "hero demo videos missing"
     assert "assets/ui/" not in html, "historical UI capture still referenced"
     assert "assets/ui-041/" not in html, "demo capture still referenced instead of research-wiki"
     ui_images = page.images
-    expected = {"overview.jpg", "vaporwave.jpg", "sunset.jpg", "groups.jpg", "customize.jpg", "share.jpg", "export-options.jpg", "export-result.png", "3d-panel.png", "3d-graph.jpg", "3d-around.jpg", "3d-export.jpg"}
+    expected = {"vaporwave.jpg", "sunset.jpg", "groups.jpg", "customize.jpg", "share.jpg", "export-options.jpg", "export-result.png", "3d-panel.png", "3d-graph.jpg", "3d-around.jpg", "3d-export.jpg"}
     assert {Path(image["src"]).name for image in ui_images} == expected, "current capture coverage incomplete"
     for image in ui_images:
         data = (file.parent / image["src"]).read_bytes()
@@ -91,7 +92,7 @@ english = (ROOT / "en/index.html").read_text()
 assert not re.search(r"[가-힣]", english), "untranslated Korean on English page"
 assert 'href="../?lang=ko"' in english, "English page needs a working Korean link"
 css = (ROOT / "style.css").read_text()
-for selector in (".hero-shot img", ".gallery img"):
+for selector in (".hero-shots video", ".gallery img"):
     rule = re.search(re.escape(selector) + r"\s*\{([^}]+)\}", css)
     assert rule and re.search(r"height:\s*auto\s*;", rule[1]), f"{selector} must preserve rendered image ratio"
 print("Guide structure, current screenshot coverage, JPEG/PNG dimensions and English navigation passed")
